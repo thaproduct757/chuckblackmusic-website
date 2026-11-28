@@ -8,6 +8,14 @@ window.CHUCK_VIDEOS = {
     "id": "2wWQSoWTqvA"
   },
   {
+    "title": "HEARTBREAKER",
+    "id": "39-qd_3HaOE"
+  },
+  {
+    "title": "MILE HIGH",
+    "id": "Qc67nqjBUJY"
+  },
+  {
     "title": "BE CAUTIOUS",
     "id": "1dXpiAGoi0A"
   },
