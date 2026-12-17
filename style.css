@@ -49,3 +49,6 @@
 .merch-image img{width:100%;height:100%;object-fit:contain}
 .merch-details{padding:12px 13px 15px}
 @media(max-width:600px){.merch-grid{gap:12px}.merch-image{height:135px;padding:7px}}
+
+/* Published book */
+.book-layout{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;max-width:1000px}.book-cover{width:100%;max-width:270px;height:auto;justify-self:center;box-shadow:0 16px 42px #0008;border:1px solid #ffffff20}.book-feature{background:linear-gradient(120deg,#191014,#0a090c 70%)}.book-prose{max-width:850px}.book-wrap{width:100%;max-width:680px;margin:24px auto}.book-player{margin-top:20px;max-width:560px}.book-player iframe{width:100%;aspect-ratio:16/9;border:0}.book-feature h3{margin-top:0}.book-feature h2{margin-bottom:6px}@media(max-width:640px){.book-layout{grid-template-columns:1fr;gap:24px}.book-cover{max-width:200px}.book-feature .buttons{flex-wrap:wrap}}
